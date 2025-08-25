@@ -1,6 +1,8 @@
-- Hi, I'm Rowin Smith, a student at Colgate University studying Computer Science and Environmental Studies
-- I'm a rising softmore enrolled in COSC 215: Software Analysis and Testing for the fall semester
-- I'm currently working on a Minecraft mod centered around cheesemaking, as I work as a dairy technician during the summer
+- Hi, I'm Rowin Smith, a student at Colgate University studying Computer Science and Geography
+- I'm a junior enrolled in COSC 208: Intro to Computing Systems for the fall semester
+- Past courses include: Intro to Computer Science I/II, Data Structures and Algorithms, Software Analyis and Testing, Discrete Structures
+- Primary interest is in numerical weather prediction
+- Currently learning full-stack webdev through The Odin Project
 - Feel free to reach out at rgsmith@colgate.edu
 
 <!---
